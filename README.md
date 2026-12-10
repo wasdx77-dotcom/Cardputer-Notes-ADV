@@ -1,6 +1,10 @@
 # Cardputer-Notes-ADV
 A small Notes App for Cardputer ADV and M5Launcher
 
+# Fertige Firmware
+ 
+ .pio/build/cardputer-adv/firmware.bin
+
 # M5Stack Cardputer ADV – Tagebuch (SD-Card Diary)
 
 Eine schlanke, eigenständige Notiz/Tagebuch-Firmware für den **M5Stack Cardputer ADV** (Stamp-S3A, 8 MB Flash, kein PSRAM), optimiert für den Start über den **M5Launcher** und die dauerhafte Speicherung auf der microSD-Karte.
@@ -37,3 +41,5 @@ Eine schlanke, eigenständige Notiz/Tagebuch-Firmware für den **M5Stack Cardput
 3. Kompilieren:
    ```powershell
    pio run
+
+  
